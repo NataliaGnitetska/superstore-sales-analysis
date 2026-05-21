@@ -31,7 +31,7 @@
 ### Аналіз
 Для перевірки гіпотези було проведено аналіз середнього прибутку (AVG(profit)) залежно від розміру знижки (discount).
 
-![SQL](screenshots/Analysis of the Impact of Discounts on Profit.png)
+![SQL](screenshots/Analysis_of_the_Impact_of_Discounts_on_Profit.png)
 
 
 |  discount  |  orders_count  |  avg_profit  |
