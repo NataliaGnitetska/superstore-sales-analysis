@@ -19,7 +19,7 @@
 ### Завантаження даних
 Щоб уникнути помилок під час імпорту, всі колонки спочатку були завантажені в проміжну таблицю sales_raw з типом даних TEXT.
 
-![SQL](SQL/00_create_raw_table.sql)
+![SQL 00_create_raw_table.sql](SQL/00_create_raw_table.sql)
 
 ### Очищення даних
 Для створення очищеної таблиці sales_clean були використані SQL-перетворення:
@@ -39,7 +39,7 @@
 ### Аналіз
 Для перевірки гіпотези було проведено аналіз середнього прибутку (AVG(profit)) залежно від розміру знижки (discount).
 
-![SQL](SQL/01_discount_analysis.sql)
+![SQL 01_discount_analysis.sql](SQL/01_discount_analysis.sql)
 
 
 |  discount  |  orders_count  |  avg_profit  |
@@ -84,7 +84,7 @@
 - середньої знижки (avg discount);
 - середнього прибутку (avg profit).
 
-![SQL](SQL/02_category_profitability.sql)
+![SQL 02_category_profitability.sql](SQL/02_category_profitability.sql)
 
 Результати показали:
 
