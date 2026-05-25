@@ -92,6 +92,11 @@
 - середньої знижки (avg discount);
 - середнього прибутку (avg profit).
 
+### Методи аналізу
+- порівняльний аналіз;
+- аналіз прибутковості;
+- категоріальний аналіз.
+
 ### SQL-запити
 ![SQL 02_category_profitability.sql](SQL/02_category_profitability.sql)
 
