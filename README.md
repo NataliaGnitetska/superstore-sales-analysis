@@ -114,7 +114,7 @@
 - прибутковість (`profit margin`).
 
 ### SQL-запити
-![SQL 03_regional_analysis.sql](sql/03_regional_analysis.sql)
+![SQL 03_regional_analysis.sql](SQL/03_regional_analysis.sql)
 
 ### Результати
 
