@@ -171,7 +171,7 @@
 - збиткові періоди.
 
 ### SQL-запити
-[View SQL Query](sql/04_monthly_sales_trends.sql)
+![SQL 04_monthly_sales_trends.sql](SQL/04_monthly_sales_trends.sql)
 
 ### Підсумкова таблиця
 
