@@ -211,7 +211,7 @@
 - категорії товарів із найбільшою кількістю збиткових позицій.
 
 ### SQL-запити
-[View SQL Query](sql/05_unprofitable_products.sql)
+![SQL 05_unprofitable_products.sql](SQL/05_unprofitable_products.sql)
 
 ### Підсумкова статистика
 
