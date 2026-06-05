@@ -18,7 +18,7 @@
 Для проекту була використана база даних з [Kaggle](https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales)
 
 ## Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Dashboard.png)
 **Power BI Dashboard:** [Посилання]
 
 ## Імпорт та підготовка даних
