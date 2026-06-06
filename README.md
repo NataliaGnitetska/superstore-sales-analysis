@@ -20,6 +20,7 @@
 ## Dashboard
 ![Dashboard](screenshots/Dashboard.png)
 **Power BI Dashboard:** [Посилання]
+[Superstore_Dashboard.pbix](Superstore_Dashboard.pbix)
 
 ## Імпорт та підготовка даних
 Дані були імпортовані з CSV-файлу в PostgreSQL за допомогою pgAdmin.
