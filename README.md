@@ -20,7 +20,7 @@
 ## Дашборд
 ![Dashboard](screenshots/Dashboard.png)
 
-[Superstore_Dashboard.pbix](Superstore_Dashboard.pbix)
+[Superstore_Dashboard.pbix](superstore_dashboard.pbix)
 
 ## Імпорт та підготовка даних
 Дані були імпортовані з CSV-файлу в PostgreSQL за допомогою pgAdmin.
