@@ -18,7 +18,7 @@
 Для проекту була використана база даних з [Kaggle](https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales)
 
 ## Дашборд
-![Dashboard](superstore_dashboard.pbix)
+![Dashboard](screenshots/Dashboard.png)
 
 [Superstore_Dashboard.pbix](Superstore_Dashboard.pbix)
 
