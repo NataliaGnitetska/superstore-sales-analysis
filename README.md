@@ -1,3 +1,5 @@
+[English](README.md) | [Українська](README.uk.md)
+
 # Superstore Sales & Profitability Analysis
 
 PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboard
