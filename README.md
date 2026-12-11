@@ -190,4 +190,94 @@ The analysis covered:
 - Seasonal fluctuations;
 - Periods with negative profit.
 
-[04_monthly
+[04_monthly_sales_trends.sql](SQL/04_monthly_sales_trends.sql)
+
+### Results
+
+| Observation | Result |
+|---|---|
+| Overall trend | Sales and profit showed an upward trend |
+| Strongest sales period | September–December |
+| Month with the highest sales | November 2014 |
+| Month with the highest profit | December 2013 |
+| Months with negative profit | July 2011, January 2012 |
+| Seasonality | Sales increased toward the end of the year |
+
+### Conclusion
+
+Throughout the study period, sales and profit showed an overall upward trend. Seasonality was also identified, with the highest sales occurring between September and December.
+
+Some months had negative profit, indicating the need for further investigation into the causes of these losses.
+
+## 📌 Case 5. Unprofitable Products Analysis
+
+### Problem
+
+Some products generate negative profit, which reduces overall business profitability. An analysis of unprofitable products was conducted to identify the most problematic items and possible causes of losses.
+
+### Analysis Method
+
+The analysis covered:
+
+- Total profit by product;
+- Sales volume;
+- Quantity sold;
+- Average discount level;
+- Distribution of unprofitable products across categories.
+
+[05_unprofitable_products.sql](SQL/05_unprofitable_products.sql)
+
+### Summary Statistics
+
+| Metric | Value |
+|---|---:|
+| Total number of products | 1862 |
+| Number of unprofitable products | 299 |
+| Number of products with zero profit | 6 |
+
+### Most Unprofitable Products
+
+| Product ID | Total Profit | Avg Discount |
+|---|---:|---:|
+| TEC-MA-10000418 | -8879.97 | 0.53 |
+| TEC-MA-10000822 | -4589.97 | 0.40 |
+| TEC-MA-10004125 | -3839.99 | 0.50 |
+| FUR-TA-10000198 | -2876.12 | 0.28 |
+| FUR-TA-10001889 | -1934.40 | 0.35 |
+
+### Number of Unprofitable Products by Category
+
+| Category | Unprofitable Products |
+|---|---:|
+| Office Supplies | 124 |
+| Furniture | 121 |
+| Technology | 54 |
+
+### Additional Observations
+
+- Most of the five most unprofitable products had high average discount levels (40–70%). This is consistent with the findings of Case 1, which identified an association between high discounts and negative profit.
+- The largest number of unprofitable products belongs to the Office Supplies and Furniture categories.
+- Furniture also has the lowest overall profitability among the categories, as identified in Case 2.
+
+### Conclusion
+
+299 out of 1,862 products generate negative profit. The most unprofitable products generate significant losses, which may be related to pricing, discount levels, or product costs.
+
+The results indicate the need to review pricing policies, control discounts, and further analyze problematic products and categories to improve overall business profitability.
+
+## 📌 Overall Conclusion
+
+This project involved a comprehensive analysis of the company's sales and profitability using SQL and PostgreSQL.
+
+The analysis revealed an association between high discount levels and negative profit. Significant discounts were often accompanied by loss-making sales, while the most unprofitable products generally had high average discount levels (40–70%).
+
+Substantial differences in profitability were also identified across product categories and regions. The Furniture category and the Central region showed the lowest profitability, which may indicate issues with profit margins or pricing policies.
+
+The time series analysis showed an overall upward trend in sales and profit throughout the study period, as well as seasonality, with the highest sales occurring toward the end of the year.
+
+### Business Recommendations
+
+- Review discount policies for products with low profitability.
+- Conduct further analysis of the Furniture category to identify the causes of low profitability.
+- Investigate the reasons for low profitability in the Central region.
+- Strengthen monitoring of loss-making products, especially those with high discount levels.
