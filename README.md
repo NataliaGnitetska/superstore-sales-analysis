@@ -12,6 +12,12 @@ PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboar
 
 У результаті аналізу сформовано висновки та бізнес-рекомендації щодо покращення прибутковості.
 
+## 📌 Дашборд
+
+![Dashboard](screenshots/Dashboard.png)
+
+[superstore_dashboard.pbix](superstore_dashboard.pbix)
+
 ## 📌 Структура проєкту
 
 1. **Підготовка даних** — імпорт, очищення та перетворення даних у PostgreSQL.
@@ -24,23 +30,15 @@ PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboar
 3. **Загальний висновок** — підсумки проведеного аналізу.
 4. **Бізнес-рекомендації** — пропозиції щодо покращення прибутковості.
 
-## 📊 Джерело даних
+## 📌 Джерело даних
 
 Для проєкту використано набір даних [Superstore Sales](https://www.kaggle.com/datasets/ishanshrivastava28/superstore-sales) з платформи Kaggle.
 
-## 📈 Дашборд
-
-![Dashboard](screenshots/Dashboard.png)
-
-[Переглянути Power BI файл](superstore_dashboard.pbix)
-
-## 🛠️ Імпорт та підготовка даних
+## 📌 Імпорт та підготовка даних
 
 Дані були імпортовані з CSV-файлу в PostgreSQL за допомогою pgAdmin.
 
 ### Проблеми під час імпорту
-
-Під час імпорту виникли такі проблеми з форматом вихідного файлу:
 
 - Роздільник `;` замість `,`.
 - Кодування WIN1251 замість UTF-8.
@@ -51,8 +49,6 @@ PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboar
 
 Щоб уникнути помилок під час імпорту, всі колонки спочатку були завантажені в проміжну таблицю `sales_raw` з типом даних `TEXT`.
 
-**SQL-запит:**
-
 [00_create_raw_table.sql](SQL/00_create_raw_table.sql)
 
 ### Очищення даних
@@ -62,8 +58,6 @@ PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboar
 - `TO_DATE()` — перетворення текстових значень у формат дати.
 - `REPLACE()` — заміна коми на крапку в числових значеннях.
 - `CAST()` — перетворення текстових значень у відповідні числові типи даних.
-
-**SQL-запит:**
 
 [00_create_clean_table.sql](SQL/00_create_clean_table.sql)
 
