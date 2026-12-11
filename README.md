@@ -1,9 +1,8 @@
 # Superstore Sales & Profitability Analysis
-Цей проєкт присвячений аналізу продажів та прибутковості магазину Superstore.
 
-У проєкті використані:
-* SQL (PostgreSQL)
-* Power BI
+PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboard
+
+Цей проєкт присвячений аналізу продажів та прибутковості магазину Superstore.
 
 У межах проєкту було проведено:
 - Імпорт і підготовка даних.
