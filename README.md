@@ -16,7 +16,7 @@ The analysis resulted in conclusions and business recommendations aimed at impro
 
 ## 📌 Dashboard
 
-[superstore_dashboard.pbix](superstore_dashboard.pbix)
+**Download the Dashboard:** [superstore_dashboard.pbix](https://github.com/NataliaGnitetska/superstore-sales-analysis/raw/refs/heads/main/superstore_dashboard.pbix)
 
 ![Dashboard](screenshots/Dashboard.png)
 
