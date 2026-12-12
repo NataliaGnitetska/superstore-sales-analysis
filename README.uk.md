@@ -15,7 +15,7 @@ PostgreSQL • SQL • Power BI • Data Cleaning • Data Analysis • Dashboar
 У результаті аналізу сформовано висновки та бізнес-рекомендації щодо покращення прибутковості.
 
 ## 📌 Дашборд
-[superstore_dashboard.pbix](superstore_dashboard.pbix)
+**Завантажити дашборд:** [superstore_dashboard.pbix](https://github.com/NataliaGnitetska/superstore-sales-analysis/raw/refs/heads/main/superstore_dashboard.pbix)
 
 ![Dashboard](screenshots/Dashboard.png)
 
